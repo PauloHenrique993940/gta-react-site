@@ -1,0 +1,28 @@
+/* src/components/GtaButton.css */
+
+.gta-button {
+  background-color: var(--gta-yellow);
+  color: var(--gta-bg-dark);
+  border: 3px solid var(--gta-orange);
+  padding: 10px 20px;
+  margin: 10px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  cursor: pointer;
+  text-transform: uppercase;
+  transition: background-color 0.2s, transform 0.1s;
+  box-shadow: 4px 4px 0 var(--gta-orange);
+}
+
+.gta-button:hover {
+  background-color: var(--gta-orange);
+  color: white;
+  transform: translateY(-2px);
+  /* Efeito de elevação */
+}
+
+.gta-button:active {
+  transform: translateY(2px);
+  /* Efeito de clique */
+  box-shadow: 2px 2px 0 var(--gta-orange);
+}
